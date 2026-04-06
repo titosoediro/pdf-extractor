@@ -1,0 +1,8 @@
+{
+    "name": "sharp/pdf-extractor",
+    "description": "Extract tables from PDF to text",
+    "require": {
+        "php": ">=7.1",
+        "smalot/pdfparser": "^2.0"
+    }
+}

@@ -1,0 +1,5 @@
+vendor/
+uploads/*.pdf
+*.txt
+index_backup.php
+test_extract.php
